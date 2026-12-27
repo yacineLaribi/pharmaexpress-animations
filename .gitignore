@@ -1,0 +1,7 @@
+.env
+.dart_tool/
+build/
+.flutter-plugins*
+__pycache__/
+tools/build/
+.idea/
